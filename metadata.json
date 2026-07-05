@@ -1,0 +1,6 @@
+{
+  "name": "Infinity Food Camera Pro",
+  "description": "The ultimate professional food camera app. Take stunning food photos with smart scene detection, 500+ filters, styled grids, restaurant menu tools, recipe generation, and manual camera parameters.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
